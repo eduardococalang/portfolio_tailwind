@@ -1,0 +1,30 @@
+.img-resp{
+    max-width: 100%;
+    width: 13rem;
+    margin: auto;
+    
+}
+
+.concept-list {
+            list-style-type: none;
+        }
+        
+        .concept-item {
+            padding: 12px 0;
+            display: flex;
+            align-items: center;
+        }
+        
+
+        
+        .concept-icon {
+            color: white;
+            margin-right: 10px;
+            font-size: 1.2rem;
+            min-width: 20px;
+        }
+        
+        .concept-text {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
